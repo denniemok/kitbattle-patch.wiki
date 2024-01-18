@@ -40,9 +40,11 @@ To replicate this bug, follow these steps:
 
 As everyone else is using items from 1 kit while you possess abilities from 2 kits, you've successfully gained an unfair advantage.
 
+One possible way to address this issue is just not to permit your players to use /kb spawn.
+
 <hr>
 
-### How does this patch address this exploit?
+### How does this patch address both exploits?
 
 Our patch effectively resolves this issue by removing all items from your cursor and crafting inventory upon teleportation.
 
