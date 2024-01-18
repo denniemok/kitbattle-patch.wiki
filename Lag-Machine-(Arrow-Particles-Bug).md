@@ -2,6 +2,8 @@
 
 Abusers persistently abuse particles by generating hundreds of laggy arrows (with KitBattle trails) at spawn to crash the server. Very often, this is done skillfully as these arrows have to get stuck somewhere and not get cleaned up. Since arrows are no longer just bare arrows but entities with particles (heavier tracing and calculation), this exploit can easily destroy your server TPS and crash players with suboptimal PCs.
 
+<img src="https://i.imgur.com/l11x7G1.png">
+
 Although this bug is not covered by this patch, it can still be fixed easily without this plugin.
 
 <hr>
