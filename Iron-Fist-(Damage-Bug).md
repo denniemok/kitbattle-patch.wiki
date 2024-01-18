@@ -2,7 +2,7 @@
 
 Undoubtedly the most long-lasting KitBattle exploit, Iron Fist (a.k.a Damage Bug), has gained notoriety for allowing sword damage from a previously selected kit to persist even after a player logs out and back in.
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QfoNhzos6Ws/0.jpg)](https://www.youtube.com/watch?v=QfoNhzos6Ws)
+[![Youtube Video](https://img.youtube.com/vi/QfoNhzos6Ws/0.jpg)](https://www.youtube.com/watch?v=QfoNhzos6Ws)
 
 <hr>
 
@@ -26,6 +26,8 @@ To achieve this, press E, hover your cursor over a slot other than slot 1, and p
 4. Now, utilize your fist (enhanced by soup) to strike another player and witness the damage.
 
 Now, the issue becomes evident: while holding soup, your fist delivers excessively high damage. This disproportionate damage, with no doubt, originates from the previous sword.
+
+[![Youtube Video](https://img.youtube.com/vi/eZbX59p6Ksk/0.jpg)](https://www.youtube.com/watch?v=eZbX59p6Ksk)
 
 <hr>
 
