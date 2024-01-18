@@ -31,6 +31,10 @@ Now, the issue becomes evident: while holding soup, your fist delivers excessive
 
 Imagine a scenario where your previous kit included a Sharpness V diamond sword but a subpar armour suit. Upon relogging, you select a different kit with a fully enchanted set of diamond armour but a suboptimal sword. This discrepancy seems not so problematic at first, not until you begin to exploit your iron fist which has the devastating damage brought over from the Sharpness V sword. And that becomes the very moment when the kit balance on your server is disrupted.
 
+<hr>
+
+### Possible Solution
+
 To effectively mitigate this problem, consider switching the kit selector to a sword item (from the default chest item).
 
 Given the exploit relies on NOT clicking or holding the sword to inherit the previous damage, we enforce the use of a sword to select a kit to decisively eliminate the bug.
@@ -43,6 +47,10 @@ Hotbar-Items:
 Other viable sword options include WOODEN_SWORD, STONE_SWORD, IRON_SWORD, and GOLD_SWORD.
 
 Very unfortunately, this is still not sufficient to completely rule out this exploit. Please refer to the next section "Our Exclusive Solution" for a complete fix.
+
+<hr>
+
+### Our Exclusive Solution
 
 Apart from changing the kit selector, we do offer an alternative solution to mitigate this exploit.
 
