@@ -1,4 +1,4 @@
-### What is Iron First?
+### What is "Iron First"?
 
 Undoubtedly the most long-lasting KitBattle exploit, Iron Fist (a.k.a Damage Bug), has gained notoriety for allowing sword damage from a previously selected kit to persist even after a player logs out and back in.
 
@@ -6,7 +6,7 @@ Undoubtedly the most long-lasting KitBattle exploit, Iron Fist (a.k.a Damage Bug
 
 <hr>
 
-### How to replicate this exploit?
+### How to reproduce "Iron First"?
 
 To reproduce this bug, follow these steps:
 1. Choose a kit and hold the sword in slot 1.
@@ -33,13 +33,13 @@ There were instances where even the strength effect could be brought over, but t
 
 <hr>
 
-### What does this exploit imply?
+### What does "Iron First" imply?
 
 Imagine a scenario where your previous kit included a Sharpness V diamond sword but a subpar armour suit. Upon relogging, you select a different kit with a fully enchanted set of diamond armour but a suboptimal sword. This discrepancy seems not so problematic at first, not until you begin to exploit your iron fist which has the devastating damage brought over from the Sharpness V sword. And that becomes the very moment when the kit balance on your server is disrupted.
 
 <hr>
 
-### What are the solutions to this exploit?
+### How to address "Iron First"?
 
 To effectively mitigate this problem, consider switching the kit selector to a sword item (from the default chest item).
 
@@ -57,7 +57,7 @@ Very unfortunately, this is still not sufficient to completely rule out this exp
 
 <hr>
 
-### How does this patch address this exploit?
+### How does this patch combat "Iron First"?
 
 Apart from changing the kit selector, we do offer an alternative solution to mitigate this exploit.
 
