@@ -40,10 +40,11 @@ To effectively mitigate this problem, consider switching the kit selector to a s
 Given the exploit relies on NOT clicking or holding the sword to inherit the previous damage, we enforce the use of a sword to select a kit to decisively eliminate the bug.
 
 To implement this safeguard, navigate to KitBattle's config.yml and modify the kit selector item as illustrated below:
-Code (Text):
-Hotbar-Items:
-  Kit-Selector:
+
+Hotbar-Items:<br>
+  Kit-Selector:<br>
     item: 'DIAMOND_SWORD : name:&7Kit Selector (&aRight click!&7)'
+
 Other viable sword options include WOODEN_SWORD, STONE_SWORD, IRON_SWORD, and GOLD_SWORD.
 
 Very unfortunately, this is still not sufficient to completely rule out this exploit. Please refer to the next section "Our Exclusive Solution" for a complete fix.
