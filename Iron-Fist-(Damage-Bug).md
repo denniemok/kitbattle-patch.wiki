@@ -2,6 +2,8 @@
 
 Undoubtedly the most long-lasting KitBattle exploit, Iron Fist (a.k.a Damage Bug), has gained notoriety for allowing sword damage from a previously selected kit to persist even after a player logs out and back in.
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QfoNhzos6Ws/0.jpg)](https://www.youtube.com/watch?v=QfoNhzos6Ws)
+
 <hr>
 
 ### How to replicate this exploit?
