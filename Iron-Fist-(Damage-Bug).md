@@ -51,7 +51,7 @@ Very unfortunately, this is still not sufficient to completely rule out this exp
 
 <hr>
 
-### How this patch addresses this exploit?
+### How does this patch address this exploit?
 
 Apart from changing the kit selector, we do offer an alternative solution to mitigate this exploit.
 
