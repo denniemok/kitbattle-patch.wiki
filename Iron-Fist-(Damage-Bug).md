@@ -1,3 +1,5 @@
+### Introduction
+
 Undoubtedly the most long-lasting KitBattle exploit, Iron Fist (a.k.a Damage Bug), has gained notoriety for allowing sword damage from a previously selected kit to persist even after a player logs out and back in.
 
 <hr>
@@ -8,16 +10,19 @@ To reproduce this bug, follow these steps:
 1. Choose a kit and hold the sword in slot 1.
 2. Re-enter the server and join KitBattle.
 3. Utilize your bare fist (without holding any items) to strike another player and observe the inflicted damage.
+
 Surprisingly, your fist will inflict the same damage as the sword you used before relogging, hence the moniker "Iron Fist".
 
 However, without selecting a kit, one has only a powerful fist but no armour. This may seem insignificant at first until another twist to this bug comes into play, which changes to whole story.
 
 After rejoining the server, instead of immediately exploiting your bare fist, perform the following actions:
+
 1. Relocate the kit selector item to a different hot bar slot.
 To achieve this, press E, hover your cursor over a slot other than slot 1, and press 1.
 2. The kit selector will have moved to the slot under your cursor.
 3. Select a kit but avoid holding or clicking the sword in slot 1, to prevent damage from resetting.
 4. Now, utilize your fist (enhanced by soup) to strike another player and witness the damage.
+
 Now, the issue becomes evident: while holding soup, your fist delivers excessively high damage. This disproportionate damage, with no doubt, originates from the previous sword.
 
 <hr>
