@@ -10,7 +10,7 @@ Abusers persistently abuse particles by generating hundreds of laggy arrows (wit
 
 Although this bug is not covered by this patch, it can still be fixed easily without this plugin.
 
-Consider using a scheduler to execute arrow removal periodically. If you have EssentialsX installed on your server, running "killall arrows {world}" every once in a while will completely eliminate this exploit. Setting "arrow-despawn-rate" to 300 or lower in spigot.yml also helps, but just not sufficient.
+Consider using a scheduler to execute arrow removal periodically. If you have EssentialsX installed on your server, running `killall arrows {world}` every once in a while will completely eliminate this exploit. Setting `arrow-despawn-rate` to 300 or lower in `spigot.yml` also helps, but just not sufficient.
 
 <hr>
 
