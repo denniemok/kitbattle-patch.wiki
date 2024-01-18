@@ -1,4 +1,4 @@
-### What is smuggling?
+### What is "Smuggling"?
 
 Smuggling (a.k.a. Teleport Bug) enables players to conveniently transport kit items between arenas upon teleportation, resulting in the possession of items or effects from multiple kits, thereby disrupting the game balance.
 
@@ -14,7 +14,7 @@ In a Return-To-Spawn Transport scenario, players take advantage of the /kb spawn
 
 <hr>
 
-### How to replicate the first variant?
+### How to reproduce the first variant?
 
 To replicate this bug, follow these steps:
 
@@ -30,7 +30,7 @@ As everyone else is using the default kit while you possess non-default kit item
 
 <hr>
 
-### How to replicate the second variant?
+### How to reproduce the second variant?
 
 To replicate this bug, follow these steps:
 
@@ -48,7 +48,7 @@ One possible way to address this issue is just not to permit your players to use
 
 <hr>
 
-### How does this patch address both exploits?
+### How does this patch combat "Smuggling"?
 
 Our patch effectively resolves this issue by removing all items from your cursor and crafting inventory upon teleportation.
 
