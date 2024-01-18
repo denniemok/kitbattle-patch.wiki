@@ -4,7 +4,7 @@ Undoubtedly the most long-lasting KitBattle exploit, Iron Fist (a.k.a Damage Bug
 
 <hr>
 
-### Replication Steps
+### Reproduction
 
 To reproduce this bug, follow these steps:
 1. Choose a kit and hold the sword in slot 1.
@@ -33,7 +33,7 @@ Imagine a scenario where your previous kit included a Sharpness V diamond sword 
 
 <hr>
 
-### Possible Solution
+### Solution 1
 
 To effectively mitigate this problem, consider switching the kit selector to a sword item (from the default chest item).
 
@@ -51,7 +51,7 @@ Very unfortunately, this is still not sufficient to completely rule out this exp
 
 <hr>
 
-### Our Exclusive Solution
+### Solution 2
 
 Apart from changing the kit selector, we do offer an alternative solution to mitigate this exploit.
 
