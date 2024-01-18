@@ -33,7 +33,7 @@ Imagine a scenario where your previous kit included a Sharpness V diamond sword 
 
 <hr>
 
-### What are the solutions to the exploit?
+### What are the solutions to this exploit?
 
 To effectively mitigate this problem, consider switching the kit selector to a sword item (from the default chest item).
 
@@ -64,3 +64,7 @@ Abusers who are very used to exploiting this bug can actually bypass the kit sel
 This is where this patch steps in to offer a quick fix!
 
 Enabling the "block-kb-selectkit" option entirely disables this command and all its associated aliases. It is advised to always have this option enabled as this command is largely unnecessary, given that the kit selector can efficiently fulfil its role most of the time.
+
+<hr>
+
+This project is released under the [MIT License](https://opensource.org/license/mit/).
