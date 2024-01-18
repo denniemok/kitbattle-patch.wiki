@@ -26,7 +26,7 @@ To replicate this bug, follow these steps:
 
 As everyone else is using the default kit while you possess non-default kit items, you've successfully gained an unfair advantage.
 
-<img src="https://i.imgur.com/ry7UFUD.gif">
+<img src="https://proxy.spigotmc.org/62ea7bd2c1025e3d551a9eede71e11b89f827dbc?url=https%3A%2F%2Fi.imgur.com%2Fry7UFUD.gif">
 
 <hr>
 
