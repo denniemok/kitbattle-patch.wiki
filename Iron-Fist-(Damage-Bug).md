@@ -29,6 +29,8 @@ Now, the issue becomes evident: while holding soup, your fist delivers excessive
 
 [![Youtube Video](https://img.youtube.com/vi/eZbX59p6Ksk/0.jpg)](https://www.youtube.com/watch?v=eZbX59p6Ksk)
 
+There were instances where even the strength effect could be brought over, but this is more commonly seen on bungee networks. There also exists other slight variant versions of this exploit, but most just share similar mechanics in exploiting the defective damage register.
+
 <hr>
 
 ### What does this exploit imply?
